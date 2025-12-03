@@ -25,6 +25,7 @@ export default function Home() {
   const [adminEmail, setAdminEmail] = useState("");  // 🆕
   const [adminPass, setAdminPass] = useState("");    // 🆕
 
+
   // const login_sucess_toast = () => toast("Login Sucessful ! 😀");
 
 
@@ -69,7 +70,7 @@ export default function Home() {
     if (result?.error) {
       alert(result.error);
     } else {
-      
+
       toast.success("User Login Successful ✅");
       setTimeout(() => {
         router.push("/userDashboard");
@@ -83,13 +84,13 @@ export default function Home() {
     try {
       const res = await axios.post("/api/users", { name, phone, email, pass });
       if (res.status === 200) {
-       
+
         toast.success("Account created successfully! Now you can login.");
 
         setIsLogin(true);
       }
     } catch (err) {
-      
+
       toast.error("Invalid admin credentials ❌");
 
       console.error(err);
@@ -110,7 +111,7 @@ export default function Home() {
         pass: adminPass,
       });
       if (res.status === 200) {
-        
+
         toast.success("Admin login successful ✅");
         setTimeout(() => {
           router.push("/admin");
@@ -118,7 +119,7 @@ export default function Home() {
         // router.push("/admin");
       }
     } catch (err) {
-     
+
       toast.error("Invalid admin credentials ❌");
 
     } finally {
@@ -194,9 +195,11 @@ export default function Home() {
               <input
                 type="email"
                 placeholder="Enter Email"
+                value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 required
               />
+
               <input
                 type="password"
                 placeholder="Enter Password"
@@ -204,6 +207,16 @@ export default function Home() {
                 required
               />
               <button type="submit">Login</button>
+
+
+              <p
+                style={{ cursor: "pointer", color: "#0070f3", marginTop: "10px", textAlign: "center" }}
+                onClick={() => router.push("/forgot-password")}
+              >
+                Forgot Password?
+              </p>
+
+
             </form>
 
             <br></br>
@@ -258,6 +271,7 @@ export default function Home() {
                 type="tel"
                 placeholder="Enter your Phone Number"
                 onChange={(e) => setPhone(e.target.value)}
+                maxLength={10}
                 required
               />
               <button type="submit">Sign Up</button>

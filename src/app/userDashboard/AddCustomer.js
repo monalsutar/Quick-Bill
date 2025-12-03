@@ -207,6 +207,7 @@ export default function AddCustomer() {
                             placeholder="Phone *"
                             value={newCustomer.phone}
                             onChange={(e) => setNewCustomer({ ...newCustomer, phone: e.target.value })}
+                            maxLength={10}
                         />
                         <textarea
                             placeholder="Address"
