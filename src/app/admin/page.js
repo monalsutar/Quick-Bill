@@ -8,6 +8,10 @@ import StockPageContent from "./StockPageContent";
 import StockReport from "./StockReport";
 import "./stock.css";
 
+import AddUserForm from "./AddUserForm";
+import UserManagementTable from "./UserManagementTable";
+
+
 import { ToastContainer, toast } from 'react-toastify';
 
 export default function AdminPage() {
@@ -23,6 +27,8 @@ export default function AdminPage() {
   const [name, setName] = useState(session?.user?.name || "");
   const [email, setEmail] = useState(session?.user?.email || "");
   const [password, setPassword] = useState("");
+  const [showAddUser, setShowAddUser] = useState(false);
+
 
   // Fetch admin data
   useEffect(() => {
@@ -67,6 +73,16 @@ export default function AdminPage() {
       alert("Error updating profile");
     }
   };
+
+  const fetchUsersAgain = async () => {
+    try {
+      const usersRes = await axios.get("/api/admin/users");
+      setUsers(usersRes.data.users || []);
+    } catch (err) {
+      console.error("Error fetching users again:", err);
+    }
+  };
+
 
   return (
     <div className="admin-dashboard">
@@ -136,7 +152,7 @@ export default function AdminPage() {
 
             setTimeout(() => {
               signOut({ callbackUrl: "/login" });
-            }, 1200); 
+            }, 1200);
 
           }}>
           Logout
@@ -219,37 +235,34 @@ export default function AdminPage() {
         {!editingProfile && activeCard === "workers" && (
           <section className="panel-section">
 
-            <h2>All Users / Workers 🧑‍🏭</h2>
-            <table border="1" cellPadding="8" align="center">
-              <thead>
-                <tr>
-                  <th>Email</th>
-                  <th>Role</th>
-                  <th>Last Login</th>
-                  <th>Created At</th>
-                  <th>Updated At</th>
-                </tr>
-              </thead>
-              <tbody>
-                {users.length ? (
-                  users.map((u) => (
-                    <tr key={u._id}>
-                      <td>{u.email}</td>
-                      <td>{u.role || "worker"}</td>
-                      <td>{u.lastLogin ? new Date(u.lastLogin).toLocaleString() : "—"}</td>
-                      <td>{u.createdAt ? new Date(u.createdAt).toLocaleString() : "—"}</td>
-                      <td>{u.updatedAt ? new Date(u.updatedAt).toLocaleString() : "—"}</td>
-                    </tr>
-                  ))
-                ) : (
-                  <tr>
-                    <td colSpan="5">No users found</td>
-                  </tr>
-                )}
-              </tbody>
-            </table>
+            {/* Header Row: Title Left, Add Button Right */}
+            <div className="workers-header">
+              <h2>All Users / Workers 🧑‍🏭</h2>
+
+              <button
+                className="add-user-toggle-btn"
+                onClick={() => setShowAddUser(!showAddUser)}
+              >
+                {showAddUser ? "Close Form" : "➕ Add New User"}
+              </button>
+            </div>
+
+            {/* Add User Form */}
+            {showAddUser && (
+              <AddUserForm onUserAdded={fetchUsersAgain} />
+            )}
+
+            {/* User Table */}
+            <UserManagementTable
+              users={users}
+              refreshUsers={fetchUsersAgain}
+            />
+
           </section>
         )}
+
+
+
 
         {!editingProfile && activeCard === "stock-report" && (
           <section className="panel-section">

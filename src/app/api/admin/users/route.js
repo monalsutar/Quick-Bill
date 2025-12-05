@@ -17,7 +17,7 @@ export async function GET() {
     await connection();
 
     // 🟢 Simplified query — just get name + email + role
-    const users = await User.find({}, { email: 1, role: 1, lastLogin: 1, createdAt: 1, updatedAt: 1 }).lean();
+    const users = await User.find({}, { email: 1, phone: 1, role: 1, lastLogin: 1, createdAt: 1, updatedAt: 1 }).lean();
 
 
     return new Response(JSON.stringify({ users }), { status: 200 });

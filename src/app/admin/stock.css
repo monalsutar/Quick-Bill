@@ -512,6 +512,124 @@ table td:nth-child(6) {
 }
 
 
+/* add user form */
+.add-user-box {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 400px;
+}
+
+.add-user-box input,
+.add-user-box select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.add-user-box button {
+  background: #2d2e83;
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.user-table tr.selected-row {
+  background: #d1e7ff !important;
+  font-weight: bold;
+}
+
+.user-table tr.admin-row {
+  background: #ffe8e8 !important;
+  color: #b30000;
+  font-weight: bold;
+}
+
+.table-actions {
+  margin-bottom: 15px;
+}
+
+.delete-btn {
+  background: red;
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.pagination {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+
+/* ---------- Workers Header (Title Left, Add Button Right) ---------- */
+.workers-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.add-user-toggle-btn {
+  background-color: #2d2e83;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.2s ease;
+}
+
+.add-user-toggle-btn:hover {
+  background-color: #191a5c;
+}
+
+/* ---------- Delete Button Visibility ---------- */
+.table-actions {
+  margin: 10px 0;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.delete-btn {
+  background: red;
+  color: white;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.delete-btn:hover {
+  background-color: #b30000;
+}
+
+/* ---------- Selected Row Highlight ---------- */
+.user-table tr.selected-row {
+  background: #d1e7ff !important;
+  font-weight: bold;
+}
+
+/* ---------- Admin Row Highlight ---------- */
+.user-table tr.admin-row {
+  background: #ffe8e8 !important;
+  color: #b30000;
+  font-weight: bold;
+}
+
 
 /* ---------- Responsive Dashboard ---------- */
 @media (max-width: 1024px) {

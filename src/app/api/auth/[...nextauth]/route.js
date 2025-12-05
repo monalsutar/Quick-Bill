@@ -39,7 +39,7 @@ export const authOptions = {
   callbacks: {
     // ✅ Handle database syncing when logging in with Google
     async signIn({ user, account }) {
-      console.log("Step 2: Google Auth callback triggered");
+      // console.log("Step 2: Google Auth callback triggered");
       await connection();
 
       if (account.provider === "google") {
@@ -51,6 +51,7 @@ export const authOptions = {
            console.log("New Google user → Creating in DB");
           existingUser = await User.create({
             name: user.name,
+            phone : user.phone,
             email: user.email,
             image: user.image, // ✅ Correct image
             googleId: account.providerAccountId,
@@ -61,7 +62,7 @@ export const authOptions = {
           existingUser.lastLogin = new Date();
           existingUser.image = user.image || existingUser.image;
           await existingUser.save();
-          console.log("Existing Google user → Updating last login");
+          // console.log("Existing Google user → Updating last login");
         }
       }
 
@@ -71,31 +72,33 @@ export const authOptions = {
     // ✅ Add all fields to JWT
     async jwt({ token, user, account }) {
       if (user) {
-        console.log("Step 4: Building JWT token for session");
+        // console.log("Step 4: Building JWT token for session");
         token.id = user.id || user._id;
         token.name = user.name || "Merchant";
+        token.phone = user.phone;
         token.email = user.email;
         token.image = user.image || token.image || "/user.png";
         token.role = user.role || "worker";
         token.provider = account?.provider || user.provider || "credentials";
       }
       return token;
-      console.log("Token being returned:", token);
+      // console.log("Token being returned:", token);
     },
 
     // ✅ Send complete session info to frontend
     async session({ session, token }) {
-      console.log("Step 5: Final session sent to browser:", session);
+      // console.log("Step 5: Final session sent to browser:", session);
 
       session.user = {
         id: token.id,
+        phone:token.phone,
         name: token.name,
         email: token.email,
         image: token.image,
         role: token.role,
         provider: token.provider,
       };
-      console.log("Step 6: Browser received session:", session);
+      // console.log("Step 6: Browser received session:", session);
       return session;
     },
   },
