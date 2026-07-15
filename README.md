@@ -29,12 +29,6 @@ The project demonstrates secure authentication, role-based access, real-time inv
 
 ---
 
-# 📷 Preview
-
-<img src="https://github.com/user-attachments/assets/50f355e1-5e6d-4677-81a7-8616c13a15c2">
-
----
-
 # 🚀 Tech Stack
 
 | Frontend | Backend | Database | Authentication | Payment |
