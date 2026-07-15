@@ -25,38 +25,335 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 <img width="1920" height="1080" alt="Screenshot (223)" src="https://github.com/user-attachments/assets/91cc1d1d-807a-4001-8b53-8d2e09295ee9" />
 <img width="1920" height="1080" alt="Screenshot (224)" src="https://github.com/user-attachments/assets/f587fe33-bfd8-48f6-bcce-25a4f21901fc" />
 
+# 🚀 Quick Bill – Smart Billing & Inventory Management System
 
-## Getting Started
+> A modern billing and inventory management web application built with **Next.js** to simplify invoice generation, customer management, stock tracking, and business operations.
 
-First, run the development server:
+<p align="center">
+  <img src="https://img.shields.io/badge/Next.js-15-black?logo=next.js" />
+  <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?logo=firebase" />
+  <img src="https://img.shields.io/badge/JavaScript-ES6-F7DF1E?logo=javascript" />
+  <img src="https://img.shields.io/badge/License-MIT-blue" />
+</p>
+
+---
+
+## 📖 Overview
+
+Quick Bill is a full-stack billing and inventory management application designed for retail shops and small businesses. It helps users efficiently manage products, customers, invoices, stock, and sales from a single dashboard.
+
+The application provides an intuitive interface for generating bills, tracking inventory, maintaining customer records, and monitoring business performance in real time.
+
+---
+
+# ✨ Features
+
+## 👤 Authentication
+
+- Secure Login
+- User Registration
+- Password Reset
+- Change Password
+- Protected Dashboard
+
+---
+
+## 📊 Dashboard
+
+- Modern Dashboard UI
+- Quick Navigation
+- Business Summary
+- Recent Activities
+- Quick Action Cards
+
+---
+
+## 👥 Customer Management
+
+- Add Customer
+- View Customers
+- Search Customers
+- Customer Details
+
+---
+
+## 📦 Product Management
+
+- Add Product
+- Update Product
+- Delete Product
+- Product Categories
+- Product Search
+
+---
+
+## 🧾 Billing System
+
+- Generate Invoice
+- Multiple Products in One Bill
+- Auto Price Calculation
+- GST Calculation
+- Bill Preview
+- Printable Invoice
+- Delete Bills
+- View Previous Bills
+
+---
+
+## 📈 Stock Management
+
+- Live Stock Report
+- Category-wise Products
+- Low Stock Alert
+- Quantity Tracking
+- Inventory Monitoring
+
+---
+
+## ⚙️ User Settings
+
+- Change Password
+- Logout
+- User Profile
+
+---
+
+# 🖼️ Screenshots
+
+## Authentication
+
+| Login | Register |
+|--------|----------|
+| ![](images/login.png) | ![](images/register.png) |
+
+---
+
+## Dashboard
+
+![](images/dashboard.png)
+
+---
+
+## Customer Management
+
+![](images/customers.png)
+
+---
+
+## Product Management
+
+![](images/products.png)
+
+---
+
+## Billing
+
+![](images/generate-bill.png)
+
+---
+
+## Invoice Preview
+
+![](images/invoice.png)
+
+---
+
+## Stock Report
+
+![](images/stock-report.png)
+
+---
+
+# 🛠️ Tech Stack
+
+### Frontend
+
+- Next.js
+- React.js
+- JavaScript (ES6)
+- HTML5
+- CSS3
+
+### Backend
+
+- Firebase Authentication
+- Firebase Firestore
+
+### Styling
+
+- CSS Modules
+- Responsive Design
+- Modern UI
+
+---
+
+# 📂 Project Structure
+
+```
+Quick-Bill/
+│
+├── app/
+│ ├── page.js
+│ ├── layout.js
+│ ├── dashboard/
+│ ├── login/
+│ ├── register/
+│
+├── components/
+│ ├── Dashboard
+│ ├── Customers
+│ ├── Products
+│ ├── Billing
+│ ├── Reports
+│
+├── public/
+│ ├── images/
+│ ├── icons/
+│
+├── styles/
+│
+├── firebase/
+│
+├── package.json
+│
+└── README.md
+```
+
+---
+
+# 🚀 Installation
+
+## Clone Repository
+
+```bash
+git clone https://github.com/yourusername/Quick-Bill.git
+```
+
+## Move into Project
+
+```bash
+cd Quick-Bill
+```
+
+## Install Dependencies
+
+```bash
+npm install
+```
+
+## Configure Environment Variables
+
+Create a `.env.local` file in the project root.
+
+```env
+NEXT_PUBLIC_FIREBASE_API_KEY=YOUR_API_KEY
+NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN=YOUR_AUTH_DOMAIN
+NEXT_PUBLIC_FIREBASE_PROJECT_ID=YOUR_PROJECT_ID
+NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET=YOUR_STORAGE_BUCKET
+NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID=YOUR_SENDER_ID
+NEXT_PUBLIC_FIREBASE_APP_ID=YOUR_APP_ID
+```
+
+---
+
+## Run Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+# 📱 Responsive Design
 
-To learn more about Next.js, take a look at the following resources:
+The application is fully responsive and works on:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Desktop
+- Laptop
+- Tablet
+- Mobile Devices
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+# 🔒 Security Features
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Firebase Authentication
+- Protected Routes
+- Secure User Login
+- Password Encryption
+- Session Management
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+# 📈 Future Improvements
+
+- PDF Invoice Download
+- Email Invoice
+- Barcode Scanner
+- GST Reports
+- Sales Analytics
+- Admin Dashboard
+- Dark Mode
+- Multi-user Roles
+- Cloud Backup
+
+---
+
+# 🤝 Contributing
+
+Contributions are welcome.
+
+1. Fork the repository
+
+2. Create a new branch
+
+```bash
+git checkout -b feature-name
+```
+
+3. Commit changes
+
+```bash
+git commit -m "Added new feature"
+```
+
+4. Push
+
+```bash
+git push origin feature-name
+```
+
+5. Open a Pull Request
+
+---
+
+# 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+# 👩‍💻 Developer
+
+**Monal Sutar**
+
+B.Tech Computer Engineering Graduate
+
+📧 Email: your-email@example.com
+
+🔗 LinkedIn: https://linkedin.com/in/your-profile
+
+💻 GitHub: https://github.com/yourusername
+
+---
+
+## ⭐ Support
+
+If you found this project useful, don't forget to **Star ⭐ the repository**.
