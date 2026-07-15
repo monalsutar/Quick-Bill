@@ -1,22 +1,23 @@
-# 💳 Quick Bill
-
-> A modern full-stack Billing & Inventory Management System built with **Next.js**, **MongoDB Atlas**, **JWT Authentication**, **Google OAuth**, and **Razorpay**.
-
 <p align="center">
-
-![Next.js](https://img.shields.io/badge/Next.js-15-black?logo=next.js)
-![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-green?logo=mongodb)
-![JWT](https://img.shields.io/badge/JWT-Authentication-black)
-![Google OAuth](https://img.shields.io/badge/OAuth-Google-blue?logo=google)
-![Razorpay](https://img.shields.io/badge/Razorpay-Payment-072654)
-
+  <img src="https://github.com/user-attachments/assets/8cf6626b-69c7-4dfd-888f-f57f8e780978" width="140" alt="Quick Bill Logo">
 </p>
 
----
+<h1 align="center">Quick Bill</h1>
 
-# 📷 Preview
+<p align="center">
+  <strong>Modern Billing & Inventory Management System</strong>
+</p>
 
-<img src="https://github.com/user-attachments/assets/50f355e1-5e6d-4677-81a7-8616c13a15c2">
+<p align="center">
+  Built with Next.js • MongoDB Atlas • Google OAuth • JWT • Razorpay
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=next.js" alt="Next.js" />
+  <img src="https://img.shields.io/badge/MongoDB-Atlas-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/JWT-Authentication-black?style=for-the-badge&logo=jsonwebtokens" alt="JWT" />
+  <img src="https://img.shields.io/badge/Google-OAuth-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google OAuth" />
+  <img src="https://img.shields.io/badge/Razorpay-Payment-0C2451?style=for-the-badge&logo=razorpay&logoColor=white" alt="Razorpay" />
+</p>
 
 ---
 
@@ -25,6 +26,12 @@
 Quick Bill is a full-stack billing and inventory management application designed for retail stores and small businesses. It replaces traditional manual billing with a modern digital workflow, allowing users to manage customers, products, inventory, payments, and invoices from a single platform.
 
 The project demonstrates secure authentication, role-based access, real-time inventory management, invoice generation, and payment gateway integration using modern web technologies.
+
+---
+
+# 📷 Preview
+
+<img src="https://github.com/user-attachments/assets/50f355e1-5e6d-4677-81a7-8616c13a15c2">
 
 ---
 
